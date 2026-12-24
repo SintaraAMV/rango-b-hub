@@ -1,98 +1,51 @@
 # Rango B
 
-Rango B is a collection of small, clearly scoped digital services focused on solving concrete technical problems with verifiable results.
+Rango B is a collection of focused digital services for websites and web applications. Each engagement starts with an agreed technical problem, a defined scope and acceptance criteria, and ends with evidence of the work performed.
 
-The system is currently in pre-launch development and internal validation.
+## Services
 
-## Current Service
+The five fixed-price packages are active in [Upwork Project Catalog](https://www.upwork.com/freelancers/omarm116) as of December 24, 2026. Delivery starts after complete requirements; one scope-related revision is included. Customized projects require a separate scope and quote.
 
-### Bugfix Express
+| Service | Published package | Scope |
+|---|---:|---|
+| [Bugfix Express](https://www.upwork.com/services/product/development-it-one-reproducible-web-app-bug-fixed-and-tested-2127190348816384162) | $99 · 3 days | Repair and test one reproducible website or web app bug. |
+| [Deploy Express](https://www.upwork.com/services/product/development-it-a-node-js-web-app-deployed-and-verified-2127209351609778338) | $59 · 3 days | Deploy one existing site or app to a compatible destination; verify the live URL and agreed behavior. |
+| [Technical Diagnosis](https://www.upwork.com/services/product/development-it-a-technical-diagnosis-of-one-web-app-issue-2127896764898806477) | $59 · 3 days | Investigate one issue and provide evidence and a repair plan; implementation is not included. |
+| [AI App Rescue — Web](https://www.upwork.com/services/product/development-it-a-targeted-recovery-of-your-ai-built-web-app-2128077007904768162) | $249 · 5 days | Recover one affected workflow in an AI-built web app. |
+| [Production Readiness](https://www.upwork.com/services/product/development-it-a-production-readiness-review-and-targeted-fixes-for-your-web-app-2128615957434138786) | $299 · 5 days | Focused readiness review of one working web app, one agreed feasible fix, and GO / conditional GO / NO-GO report. |
 
-A focused service for diagnosing and fixing a bounded software defect in an existing application.
+No package includes an unlimited repair, a full redesign or rebuild, or an unrestricted production/security audit. Hosting, domains and other third-party costs are separate. Scope and compatibility are confirmed before work.
 
-Typical workflow:
+## Technical evidence
 
-`Reproduce → Isolate → Root Cause → Minimal Fix → Tests → Validation → Delivery`
+| Repository | Independent demonstration |
+|---|---|
+| [Bugfix Basic](https://github.com/SintaraAMV/rango-b-bugfix-demo-basic) | Order creation failed when an optional coupon was omitted; root cause, minimal correction and regression tests for the original coupon flow. |
+| [Bugfix Realistic](https://github.com/SintaraAMV/rango-b-bugfix-demo-realistic) | Frontend/backend interaction, persistent state, competing hypotheses, focused correction and before/after regression evidence. |
+| [Technical Diagnosis](https://github.com/SintaraAMV/rango-b-diagnostic-demo-03) | TaskBoard root-cause investigation with a documented conclusion. |
+| [Deploy Express](https://github.com/SintaraAMV/rango-b-deploy-demo) | Node.js/Express application deployment and functionality verification in a demo environment. |
+| [AI App Rescue](https://github.com/SintaraAMV/rango-b-ai-rescue-demo) | OrderDesk recovery of related workflow errors in a controlled environment. |
+| [Production Readiness](https://github.com/SintaraAMV/rango-b-production-ready-demo) | TeamVault release readiness evaluation with a conditional GO result; controls and recovery checked in the demo environment. |
 
-The goal is not to rewrite an application, but to identify the actual cause of a specific defect, apply the smallest reasonable correction, and verify that the affected flow works correctly.
+### Additional published portfolio evidence
 
-## Technical Demos
+- **Modern Web Deployment | Vite & Cloudflare:** LeadBoard static build on Cloudflare Pages and Workers Static Assets; three automated browser tests passed. Separate personal Vercel lab verified Git-based redeployment.
+- **Full-Stack Application & Database Integration:** Next.js and TypeScript; local Supabase, MongoDB and MySQL integrations with synthetic data in a read-only demo; 23 successful test executions. Does not imply production migration or write-operation coverage.
+- **WordPress & Elementor Responsive Bug Fix:** Elementor Free mobile overflow corrected from 960 px to 390 px; Playwright checks preserved desktop layout and verified navigation.
 
-Two Bugfix Express demonstrations are currently available.
+All eight projects are listed in the Upwork portfolio. Public repositories contain independent demonstrations, not client source code or client data. Modern deployment, database integration and WordPress evidence is limited to the tested scenarios.
 
-### Demo 01 — Basic
+## Workflow and principles
 
-A small controlled case used to validate the fundamental Bugfix Express workflow.
+`Define scope → Reproduce / inspect → Targeted work → Functional checks → Evidence → Delivery`
 
-**Problem:** order creation failed when an optional coupon code was omitted.
-
-**Result:** the root cause was isolated, a minimal fix was implemented, and regression tests confirmed both the corrected case and the previously working coupon flow.
-
-Repository:
-
-https://github.com/SintaraAMV/rango-b-bugfix-demo-basic
-
----
-
-### Demo 02 — Realistic
-
-A more realistic application scenario designed to represent the type of debugging work that may occur in an actual client project.
-
-The demo includes:
-
-- frontend and backend interaction;
-- persistent application state;
-- a non-obvious defect;
-- multiple initially plausible hypotheses;
-- root-cause investigation;
-- minimal code correction;
-- regression testing;
-- before/after evidence.
-
-Repository:
-
-https://github.com/SintaraAMV/rango-b-bugfix-demo-realistic
+- Clear scope and acceptance criteria; no unnecessary refactoring or expansion.
+- Safe, authorized access and changes; testing against the agreed behavior.
+- Documented results, remaining limitations and next steps.
+- AI may assist, but tests, logs, and observable behavior support technical claims.
 
 ## Status
 
-### Bugfix Express
+Commercial launch is underway. All five service packages are published and technical demos completed. Internal demonstrations do not constitute paid work, client testimonials, or guarantees of production readiness.
 
-- Operational workflow: developed
-- Basic technical demo: completed
-- Realistic technical demo: completed
-- Full client simulation: pending final validation
-
-### Other Rango B Services
-
-Planned:
-
-- Technical Diagnosis
-- Deploy Express
-
-These services will be added after their operational workflows, demos, and simulations are validated.
-
-## Principles
-
-Rango B is built around a few operating principles:
-
-- clearly bounded scope;
-- reproducible problems;
-- evidence-based debugging;
-- minimal reasonable changes;
-- technical and functional validation;
-- documented delivery;
-- no unnecessary expansion of scope.
-
-AI tools may assist analysis and implementation, but the final result is validated through execution, tests, logs, and observable application behavior.
-
-## Repository Structure
-
-This repository acts as the central index for Rango B.
-
-Individual technical demos and future service examples are maintained in separate repositories to preserve independent Git history, tests, and evidence.
-
-## Disclaimer
-
-All current examples are technical demonstrations created for internal validation and portfolio evidence.
-
-They do not represent real client projects or client data.
+This repository serves as the public index. Individual demo repositories preserve their own history and evidence.

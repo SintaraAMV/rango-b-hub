@@ -2,6 +2,8 @@
 
 Rango B is a collection of focused digital services for websites and web applications. Each engagement starts with an agreed technical problem, a defined scope and acceptance criteria, and ends with evidence of the work performed.
 
+[Sintara Studios Projects](https://sintara-studios.com/projects) · [Upwork profile](https://www.upwork.com/freelancers/omarm116)
+
 ## Services
 
 The five fixed-price packages are active in [Upwork Project Catalog](https://www.upwork.com/freelancers/omarm116) as of December 24, 2026. Delivery starts after complete requirements; one scope-related revision is included. Customized projects require a separate scope and quote.
@@ -22,7 +24,8 @@ No package includes an unlimited repair, a full redesign or rebuild, or an unres
 |---|---|
 | [Bugfix Basic](https://github.com/SintaraAMV/rango-b-bugfix-demo-basic) | Order creation failed when an optional coupon was omitted; root cause, minimal correction and regression tests for the original coupon flow. |
 | [Bugfix Realistic](https://github.com/SintaraAMV/rango-b-bugfix-demo-realistic) | Frontend/backend interaction, persistent state, competing hypotheses, focused correction and before/after regression evidence. |
-| [Technical Diagnosis](https://github.com/SintaraAMV/rango-b-diagnostic-demo-03) | TaskBoard root-cause investigation with a documented conclusion. |
+| [Technical Diagnosis — TaskBoard](https://github.com/SintaraAMV/rango-b-diagnostic-demo-03) | Lost-note investigation: incident fixture and read-only source diagnosis. |
+| [Technical Diagnosis — TaskFlow](https://github.com/SintaraAMV/rango-b-diagnostic-demo-02) | Reporting discrepancy fixture: inconsistent date fields and cached summaries. |
 | [Deploy Express](https://github.com/SintaraAMV/rango-b-deploy-demo) | Node.js/Express application deployment and functionality verification in a demo environment. |
 | [AI App Rescue](https://github.com/SintaraAMV/rango-b-ai-rescue-demo) | OrderDesk recovery of related workflow errors in a controlled environment. |
 | [Production Readiness](https://github.com/SintaraAMV/rango-b-production-ready-demo) | TeamVault release readiness evaluation with a conditional GO result; controls and recovery checked in the demo environment. |
@@ -33,7 +36,14 @@ No package includes an unlimited repair, a full redesign or rebuild, or an unres
 - **Full-Stack Application & Database Integration:** Next.js and TypeScript; local Supabase, MongoDB and MySQL integrations with synthetic data in a read-only demo; 23 successful test executions. Does not imply production migration or write-operation coverage.
 - **WordPress & Elementor Responsive Bug Fix:** Elementor Free mobile overflow corrected from 960 px to 390 px; Playwright checks preserved desktop layout and verified navigation.
 
-All eight projects are listed in the Upwork portfolio. Public repositories contain independent demonstrations, not client source code or client data. Modern deployment, database integration and WordPress evidence is limited to the tested scenarios.
+The eight Rango B portfolio demonstrations are distinct from the two developed projects below; the additional TaskFlow repository is a diagnostic fixture. Public repositories contain independent demonstrations, not client source code or client data. Modern deployment, database integration and WordPress evidence is limited to the tested scenarios.
+
+## Developed independent projects
+
+- [Sintara Studios website](https://sintara-studios.com/projects#sintara-website) — live website, responsive interface and deployment; [source](https://github.com/SintaraAMV/sintara-studios-web).
+- [GYM Omar](https://sintara-studios.com/projects#gym-omar) — personal Android/PWA workout app, actual application recording and verified offline reload with local persistence. The walkthrough is read-only; the app source and personal records are not publicly hosted.
+
+These two projects provide additional independent portfolio evidence; they do not change the five Rango B packages or introduce new commercial services.
 
 ## Workflow and principles
 
